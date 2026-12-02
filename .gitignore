@@ -12,6 +12,7 @@ dist/
 apps/live-site/.next
 apps/live-site/node_modules
 apps/live-site/.vercel
+.vercel
 
 # generated tokens (rerun npm run tokens:sync)
 tokens/dist
